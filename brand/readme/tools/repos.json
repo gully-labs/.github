@@ -1,0 +1,3277 @@
+[
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-13T07:51:20Z",
+  "repo": "website",
+  "product": "labs",
+  "title": [
+   "The Gully Labs hub,",
+   "one codebase."
+  ],
+  "line": "The source of gullylabs.xyz: every Gully product, the docs and the app.",
+  "panel": "What is inside",
+  "steps": [
+   [
+    "layout-grid",
+    "Every Gully product",
+    "one hub"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullylabs.xyz"
+   ],
+   [
+    "activity",
+    "Status page",
+    "status.gullylabs.xyz"
+   ],
+   [
+    "bot",
+    "Telegram Mini App",
+    "@GullyLabsBot"
+   ]
+  ],
+  "what": "The React + Vite source of [gullylabs.xyz](https://gullylabs.xyz): the hub for every Gully product, the docs and the app.",
+  "install": "npm ci",
+  "first": "npm run dev",
+  "firstNote": "opens the site locally (Vite)",
+  "links": [
+   "site",
+   "docs",
+   "status",
+   "x",
+   "news",
+   "bot",
+   "github"
+  ],
+  "badges": {
+   "license": "license"
+  },
+  "topics": [
+   "gully-labs",
+   "website",
+   "react",
+   "vite",
+   "typescript",
+   "web3",
+   "defi",
+   "tokenized-stocks"
+  ],
+  "homepage": "https://gullylabs.xyz",
+  "description": "Gully Labs: the source of gullylabs.xyz, the hub for every Gully product, the docs and the app"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-13T00:05:00Z",
+  "repo": "gully-mcp",
+  "product": "labs",
+  "title": [
+   "Gully data for",
+   "your AI agent."
+  ],
+  "line": "Read-only MCP server for Gully Chain, Gully Core, Gully RPC, Holder Map and Gully Security. Nothing signs or sends.",
+  "panel": "How it works",
+  "steps": [
+   [
+    "plug",
+    "Add it to your MCP client",
+    "Claude, Cursor, VS Code"
+   ],
+   [
+    "message-square",
+    "Your agent asks",
+    "read-only tools"
+   ],
+   [
+    "database",
+    "Live reads",
+    "chain, indexer, Gully Core"
+   ],
+   [
+    "shield-check",
+    "Never signs or sends",
+    "no keys, no seeds"
+   ]
+  ],
+  "what": "A read-only [Model Context Protocol](https://modelcontextprotocol.io) server for the Gully ecosystem. Not on npm yet: it runs straight from GitHub.",
+  "install": "claude mcp add gully -- npx -y github:gully-labs/gully-mcp",
+  "first": "npx -y github:gully-labs/gully-mcp --http",
+  "firstNote": "streamable HTTP on http://127.0.0.1:3333/mcp",
+  "links": [
+   "docs-chain-mcp",
+   "site",
+   "x",
+   "github"
+  ],
+  "badges": {
+   "license": "license"
+  },
+  "topics": [
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "ai-agents",
+   "claude",
+   "evm",
+   "gully-chain",
+   "gully-core",
+   "typescript",
+   "gully-labs"
+  ],
+  "homepage": "https://docs.gullychain.xyz/mcp-server/",
+  "description": "Gully MCP: read-only Model Context Protocol server for the Gully ecosystem (Gully Chain, Gully RPC, Gully Core, Holder Map, Gully Security). Nothing signs or sends."
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-10T18:46:04Z",
+  "repo": "gully-devtools",
+  "product": "labs",
+  "title": [
+   "Gully for",
+   "developers."
+  ],
+  "line": "The gully CLI, a VS Code and Cursor extension, a GitHub App and a desktop app. Not on npm yet: run it from a checkout.",
+  "panel": "What is inside",
+  "tag": "NOT ON NPM YET",
+  "steps": [
+   [
+    "terminal",
+    "gully CLI",
+    "from a checkout"
+   ],
+   [
+    "code",
+    "VS Code + Cursor",
+    "extension"
+   ],
+   [
+    "git-pull-request",
+    "GitHub App",
+    "handler"
+   ],
+   [
+    "monitor",
+    "Desktop app",
+    "Tauri"
+   ]
+  ],
+  "what": "Gully for developers: the `gully` CLI, a VS Code / Cursor extension, a GitHub App handler and a Tauri desktop app. TypeScript, MIT.",
+  "install": "git clone https://github.com/gully-labs/gully-devtools && cd gully-devtools && npm install && npm run build",
+  "first": "node packages/cli/dist/src/bin.js --help",
+  "firstNote": "the gully command",
+  "links": [
+   "docs-chain",
+   "site",
+   "x",
+   "github"
+  ],
+  "badges": {
+   "license": "license"
+  },
+  "topics": [
+   "cli",
+   "vscode-extension",
+   "cursor",
+   "github-app",
+   "tauri",
+   "developer-tools",
+   "typescript",
+   "gully-chain",
+   "gully-labs",
+   "web3"
+  ],
+  "homepage": "https://docs.gullychain.xyz/",
+  "description": "Gully devtools: the gully CLI, a VS Code / Cursor extension, a GitHub App and a desktop app. MIT"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "safe-wallet-monorepo",
+  "product": "multisig",
+  "pushedAt": "2026-12-10T17:27:56Z",
+  "title": [
+   "Gully Multisig:",
+   "the Safe wallet app."
+  ],
+  "line": "The Safe wallet web app with Gully Chain and the Gully Multisig networks added.",
+  "fork": {
+   "upstream": "safe-global/safe-wallet-monorepo",
+   "owner": "safe-global",
+   "licence": "GPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of safe-wallet-monorepo",
+    "GPL-3.0 licence kept"
+   ],
+   [
+    "wallet",
+    "Multisig wallet app",
+    "gullymultisig.xyz"
+   ],
+   [
+    "shield-check",
+    "Part of Gully Multisig",
+    "gullymultisig.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "safe",
+   "multisig",
+   "nextjs",
+   "wallet",
+   "gully-chain",
+   "gully-multisig",
+   "gully-labs"
+  ],
+  "homepage": "https://gullymultisig.xyz",
+  "description": "Gully Multisig: the Safe wallet web app with Gully Chain as a supported network · fork of safe-global/safe-wallet-monorepo (GPL-3.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "eth-faucet",
+  "product": "chain",
+  "pushedAt": "2026-12-10T17:26:06Z",
+  "title": [
+   "Gully Faucet:",
+   "testnet ETH."
+  ],
+  "line": "Testnet ETH for Gully Chain Testnet (chain 485590). Testnet only: the coins have no value.",
+  "fork": {
+   "upstream": "chainflag/eth-faucet",
+   "owner": "chainflag",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of chainflag/eth-faucet",
+    "MIT licence kept"
+   ],
+   [
+    "droplet",
+    "Testnet faucet",
+    "faucet.gullychain.xyz"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "faucet",
+   "testnet",
+   "go",
+   "gully-chain",
+   "evm",
+   "ethereum",
+   "gully-labs"
+  ],
+  "homepage": "https://faucet.gullychain.xyz",
+  "description": "Gully Chain: Gully Faucet: testnet ETH for Gully Chain Testnet (chain 485590) · fork of chainflag/eth-faucet (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "hyperlane-warp-ui-template",
+  "product": "chain",
+  "pushedAt": "2026-12-10T17:25:48Z",
+  "title": [
+   "Gully Bridge:",
+   "Hyperlane warp routes."
+  ],
+  "line": "The Hyperlane warp route bridge UI for Gully Chain routes.",
+  "fork": {
+   "upstream": "hyperlane-xyz/hyperlane-warp-ui-template",
+   "owner": "hyperlane-xyz",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of hyperlane-warp-ui-template",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "arrow-left-right",
+    "Warp route bridge UI",
+    "Hyperlane"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "hyperlane",
+   "bridge-ui",
+   "nextjs",
+   "interoperability",
+   "gully-chain",
+   "warp-routes",
+   "gully-labs"
+  ],
+  "homepage": "https://bridge.gullychain.xyz",
+  "description": "Gully Chain: Gully Bridge: the Hyperlane warp route bridge UI for Gully Chain routes · fork of hyperlane-xyz/hyperlane-warp-ui-template (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-10T17:25:30Z",
+  "repo": "gully-core-sdk",
+  "product": "core",
+  "title": [
+   "Build on",
+   "Gully Core."
+  ],
+  "line": "SDK, CLI and app template for Gully Core on Anubis, Robinhood Chain, Base, BNB Chain, Kinetiq Elysium and Gully Chain Testnet.",
+  "panel": "How it works",
+  "panelRight": "npm 0.3.1",
+  "steps": [
+   [
+    "package",
+    "npm i @gullylabs/core-sdk",
+    "ESM + CommonJS, typed"
+   ],
+   [
+    "book-open-text",
+    "One address book",
+    "every Gully Core chain"
+   ],
+   [
+    "flask-conical",
+    "Simulate first",
+    "every CLI send"
+   ],
+   [
+    "wallet",
+    "Your user signs",
+    "keystore or hardware wallet"
+   ]
+  ],
+  "what": "TypeScript tools for [Gully Core](https://gullycore.xyz): the SDK, the `gullycore` CLI and an app template for a DEX or a launchpad. MIT.",
+  "install": "npm i @gullylabs/core-sdk viem",
+  "first": "npm create @gullylabs/core-app@latest my-app",
+  "firstNote": "scaffold a DEX or a launchpad app",
+  "links": [
+   "site",
+   "app",
+   "docs",
+   "x",
+   "github",
+   "npm"
+  ],
+  "badges": {
+   "npm": "@gullylabs/core-sdk",
+   "license": "license",
+   "ci": "ci.yml"
+  },
+  "topics": [
+   "gully-core",
+   "sdk",
+   "cli",
+   "typescript",
+   "viem",
+   "dex",
+   "launchpad",
+   "defi",
+   "evm",
+   "base",
+   "bnb-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://docs.gullycore.xyz",
+  "description": "Gully Core SDK, CLI and app template (MIT): @gullylabs/core-sdk, @gullylabs/core-cli, @gullylabs/create-core-app"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-07T23:40:41Z",
+  "repo": "swoop-mobile",
+  "product": "swoop",
+  "title": [
+   "Swoop Ads in phone",
+   "apps and games."
+  ],
+  "line": "Native SDKs for Android, iOS, React Native and Unity. Not published yet: build from a checkout.",
+  "panel": "How it works",
+  "tag": "NOT PUBLISHED",
+  "steps": [
+   [
+    "smartphone",
+    "Add the SDK",
+    "Android, iOS, RN, Unity"
+   ],
+   [
+    "panel-top",
+    "The slot fits or collapses",
+    "exact size or nothing"
+   ],
+   [
+    "eye",
+    "Counted only when seen",
+    "half on screen"
+   ],
+   [
+    "ban",
+    "No ads on no-ad screens",
+    "your rules win"
+   ]
+  ],
+  "what": "Native Swoop Ads SDKs for phone apps and games: Kotlin, Swift, React Native and Unity. **Not published** to any registry yet. MIT.",
+  "install": "git clone https://github.com/gully-labs/swoop-mobile && cd swoop-mobile/android",
+  "first": "gradle test :sample:assembleDebug",
+  "firstNote": "builds the Android library and sample app (Gradle 8+, JDK 17)",
+  "links": [
+   "site",
+   "docs-mobile",
+   "app",
+   "bot",
+   "github"
+  ],
+  "badges": {
+   "license": "license"
+  },
+  "topics": [
+   "swoop-ads",
+   "ads-sdk",
+   "android",
+   "ios",
+   "react-native",
+   "unity",
+   "kotlin",
+   "swift",
+   "mobile-ads",
+   "gully-labs"
+  ],
+  "homepage": "https://docs.swoopads.xyz/mobile/",
+  "description": "Swoop Ads: mobile SDKs for Android, iOS, React Native and Unity. Not published yet. MIT"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-07T23:40:33Z",
+  "repo": "gully-id-sdk",
+  "product": "id",
+  "title": [
+   "Sign in with Gully,",
+   "in a few lines."
+  ],
+  "line": "The typed Gully ID client, Gully Wallet for web apps and a starter app. MIT.",
+  "panel": "How it works",
+  "panelRight": "npm 0.1.0",
+  "steps": [
+   [
+    "key-round",
+    "Passkey or email",
+    "sign-in options"
+   ],
+   [
+    "user-round",
+    "One Gully ID",
+    "shared profile"
+   ],
+   [
+    "wallet",
+    "Gully Wallet",
+    "EIP-1193 + EIP-6963"
+   ],
+   [
+    "app-window",
+    "Back in your app",
+    "OpenID Connect + PKCE"
+   ]
+  ],
+  "what": "The source of the Gully ID packages: `@gullylabs/id` (sign-in client), `@gullylabs/wallet` and `create-gully-app`. MIT.",
+  "install": "npm i @gullylabs/id",
+  "first": "GullyID.renderSignIn(element)",
+  "firstNote": "draws the sign-in entry ([guide](https://gullyid.xyz/developers/sign-in-with-gully))",
+  "links": [
+   "site",
+   "docs",
+   "bot",
+   "github",
+   "npm"
+  ],
+  "badges": {
+   "npm": "@gullylabs/id",
+   "license": "license"
+  },
+  "topics": [
+   "gully-id",
+   "authentication",
+   "passkeys",
+   "webauthn",
+   "oidc",
+   "wallet",
+   "eip-1193",
+   "eip-6963",
+   "typescript",
+   "sdk",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyid.xyz/developers",
+  "description": "Gully ID SDKs: @gullylabs/id, @gullylabs/wallet, create-gully-app (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-07T21:51:34Z",
+  "repo": "sdk",
+  "product": "labs",
+  "title": [
+   "Gully Labs SDKs",
+   "on npm."
+  ],
+  "line": "Widgets, Holder Map, Gully Security and kre8 embeds for your app. TypeScript, MIT.",
+  "panel": "Packages",
+  "panelRight": "npm 0.1.0",
+  "steps": [
+   [
+    "package",
+    "@gullylabs/widgets",
+    "tracker + Holder Map"
+   ],
+   [
+    "shield-check",
+    "@gullylabs/security",
+    "scan-a-token client"
+   ],
+   [
+    "clapperboard",
+    "@gullylabs/kre8-embed",
+    "coin card, player"
+   ],
+   [
+    "megaphone",
+    "@gullylabs/ads",
+    "beta"
+   ]
+  ],
+  "what": "The Gully Labs packages on npm under `@gullylabs`: widgets, Holder Map, Gully Security and kre8 embeds. ESM + CommonJS with types. MIT.",
+  "install": "npm i @gullylabs/widgets",
+  "first": "createHoldersClient().getMap('gully', '0x...')",
+  "firstNote": "a Holder Map for a Gully Chain token, no key needed",
+  "links": [
+   "site",
+   "docs-sdk",
+   "x",
+   "github",
+   "npm"
+  ],
+  "badges": {
+   "npm": "@gullylabs/widgets",
+   "license": "license",
+   "ci": "ci.yml"
+  },
+  "topics": [
+   "gully-labs",
+   "sdk",
+   "typescript",
+   "react",
+   "widget",
+   "web-components",
+   "holder-map",
+   "tokenized-stocks",
+   "web3"
+  ],
+  "homepage": "https://docs.gullylabs.xyz/sdk",
+  "description": "Gully Labs SDKs: widgets, Holder Map, Gully Security and kre8 embeds on npm under @gullylabs. MIT"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-12-07T20:42:45Z",
+  "repo": "gully-game-sdk",
+  "product": "studio",
+  "title": [
+   "A Unity SDK for",
+   "Gully games."
+  ],
+  "line": "Gully ID sign-in, Gully Chain reads, Gully Pay x402 pay-per-call and Gully Arcade scores. Work in progress, on testnet.",
+  "panel": "How it works",
+  "panelRight": "Testnet",
+  "steps": [
+   [
+    "user-round",
+    "Sign in with Gully",
+    "OIDC + PKCE"
+   ],
+   [
+    "blocks",
+    "Gully Chain reads",
+    "testnet 485590"
+   ],
+   [
+    "credit-card",
+    "Pay per call",
+    "x402"
+   ],
+   [
+    "trophy",
+    "Arcade scores",
+    "attested on testnet"
+   ]
+  ],
+  "what": "A Unity 6 LTS client for the services Gully Studio games use. Work in progress (v0.1.0): Gully Chain and Arcade on testnet. MIT.",
+  "install": "https://github.com/gully-labs/gully-game-sdk.git#v0.1.0",
+  "installNote": "Package Manager > Add package from git URL",
+  "first": "Samples > Arcade Quickstart",
+  "firstNote": "import it from the package's Samples tab",
+  "links": [
+   "site",
+   "docs",
+   "github"
+  ],
+  "badges": {
+   "license": "license",
+   "ci": "ci.yml"
+  },
+  "topics": [
+   "unity",
+   "unity3d",
+   "sdk",
+   "gamedev",
+   "web3-games",
+   "oidc",
+   "x402",
+   "gully-chain",
+   "gully-studio",
+   "gully-labs"
+  ],
+  "homepage": "https://gullystudio.xyz",
+  "description": "Gully Studio: Unity client for Gully ID sign-in, Gully Chain reads, Gully Pay x402 pay-per-call and Gully Arcade score attestation. MIT"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "umami",
+  "product": "labs",
+  "pushedAt": "2026-11-19T18:05:07Z",
+  "title": [
+   "Gully Analytics:",
+   "wallets included."
+  ],
+  "line": "Privacy-friendly web analytics that also see wallets, chains and transactions.",
+  "fork": {
+   "upstream": "umami-software/umami",
+   "owner": "umami-software",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of umami-software/umami",
+    "MIT licence kept"
+   ],
+   [
+    "chart-line",
+    "Web analytics",
+    "analytics.gullylabs.xyz"
+   ],
+   [
+    "layout-grid",
+    "Part of Gully Labs",
+    "gullylabs.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullylabs.xyz"
+   ]
+  ],
+  "topics": [
+   "analytics",
+   "umami",
+   "web3",
+   "wallet",
+   "privacy",
+   "gully-labs"
+  ],
+  "homepage": "https://gullylabs.xyz/analytics",
+  "description": "Gully Labs: Gully Analytics: privacy-friendly web analytics that also see wallets, chains and transactions · fork of umami-software/umami (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "owned",
+  "pushedAt": "2026-11-12T01:09:16Z",
+  "repo": "gully-core",
+  "product": "core",
+  "title": [
+   "Launchpads and DEXes",
+   "on one shared core."
+  ],
+  "line": "The Gully Core Solidity contracts: core, router, hooks, launch kit, lockers, orders and vaults.",
+  "panel": "What is inside",
+  "steps": [
+   [
+    "layers",
+    "Settlement core",
+    "one shared core"
+   ],
+   [
+    "rocket",
+    "Launch kit",
+    "launchpads, lockers"
+   ],
+   [
+    "arrow-left-right",
+    "Router + orders",
+    "fills, limit, DCA"
+   ],
+   [
+    "vault",
+    "Managed vaults",
+    "liquidity rewards"
+   ]
+  ],
+  "what": "The Solidity contracts of [Gully Core](https://gullycore.xyz), with tests, deploy scripts and the public deployment records. Forked from PancakeSwap Infinity. GPL-2.0-or-later.",
+  "install": "git clone --recurse-submodules https://github.com/gully-labs/gully-core.git",
+  "first": "cd gully-core/packages/<package> && forge test --threads 1",
+  "firstNote": "Foundry 1.8.1",
+  "links": [
+   "site",
+   "app",
+   "docs",
+   "x",
+   "github"
+  ],
+  "badges": {
+   "license": "license",
+   "ci": "ci.yml"
+  },
+  "topics": [
+   "gully-core",
+   "solidity",
+   "dex",
+   "launchpad",
+   "amm",
+   "hooks",
+   "foundry",
+   "defi",
+   "evm",
+   "gully-labs"
+  ],
+  "homepage": "https://gullycore.xyz",
+  "description": "Gully Core: launchpads, DEXes and markets on one shared core, live on Anubis, Robinhood Chain, Base, BNB Chain, Kinetiq Elysium and Gully Chain Testnet"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "dimension-adapters",
+  "product": "chain",
+  "pushedAt": "2026-11-11T08:51:38Z",
+  "title": [
+   "DefiLlama adapters:",
+   "volume and fees."
+  ],
+  "line": "DefiLlama volume and fees adapters, including the Gully Chain apps.",
+  "fork": {
+   "upstream": "DefiLlama/dimension-adapters",
+   "owner": "DefiLlama",
+   "licence": null
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of dimension-adapters",
+    "upstream terms kept"
+   ],
+   [
+    "chart-column",
+    "Volume and fees adapters",
+    "DefiLlama listing"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "defillama",
+   "volume",
+   "fees",
+   "adapters",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: DefiLlama volume and fees adapters, including the Gully Chain apps · fork of DefiLlama/dimension-adapters (no licence file)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "DefiLlama-Adapters",
+  "product": "chain",
+  "pushedAt": "2026-11-10T17:29:34Z",
+  "title": [
+   "DefiLlama adapters:",
+   "TVL."
+  ],
+  "line": "DefiLlama TVL adapters, including the Gully Chain apps.",
+  "fork": {
+   "upstream": "DefiLlama/DefiLlama-Adapters",
+   "owner": "DefiLlama",
+   "licence": null
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of DefiLlama-Adapters",
+    "upstream terms kept"
+   ],
+   [
+    "chart-pie",
+    "TVL adapters",
+    "DefiLlama listing"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "defillama",
+   "tvl",
+   "adapters",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: DefiLlama TVL adapters, including the Gully Chain apps · fork of DefiLlama/DefiLlama-Adapters (no licence file)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "token-lists",
+  "product": "chain",
+  "pushedAt": "2026-11-08T21:57:27Z",
+  "title": [
+   "Token Lists:",
+   "the spec and schema."
+  ],
+  "line": "The Token Lists spec and schema behind the Gully Chain token list.",
+  "fork": {
+   "upstream": "Uniswap/token-lists",
+   "owner": "Uniswap",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/token-lists",
+    "MIT licence kept"
+   ],
+   [
+    "list-checks",
+    "Token list schema",
+    "JSON schema + types"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "token-lists",
+   "token-list",
+   "schema",
+   "typescript",
+   "gully-chain",
+   "erc20",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: The Token Lists spec and schema behind the Gully Chain token list · fork of Uniswap/token-lists (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "arbitrum-token-bridge",
+  "product": "chain",
+  "pushedAt": "2026-11-08T21:35:00Z",
+  "title": [
+   "Canonical bridge:",
+   "deposit and withdraw."
+  ],
+  "line": "The bridge UI for moving funds between Gully Chain and its parent chain.",
+  "fork": {
+   "upstream": "OffchainLabs/arbitrum-token-bridge",
+   "owner": "OffchainLabs",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of arbitrum-token-bridge",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "arrow-left-right",
+    "Canonical bridge UI",
+    "deposit, withdraw"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "arbitrum",
+   "bridge",
+   "orbit",
+   "nextjs",
+   "gully-chain",
+   "l3",
+   "gully-labs"
+  ],
+  "homepage": "https://bridge.gullychain.xyz",
+  "description": "Gully Chain: Canonical bridge UI: deposit and withdraw between Gully Chain and its parent chain · fork of OffchainLabs/arbitrum-token-bridge (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "erpc",
+  "product": "rpc",
+  "pushedAt": "2026-11-07T00:09:23Z",
+  "title": [
+   "The Gully RPC",
+   "gateway."
+  ],
+  "line": "Fault-tolerant EVM RPC proxy that serves Gully Chain and every other network on Gully RPC.",
+  "fork": {
+   "upstream": "erpc/erpc",
+   "owner": "erpc",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of erpc/erpc",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "network",
+    "RPC gateway",
+    "rpc.gullyrpc.xyz"
+   ],
+   [
+    "server",
+    "Part of Gully RPC",
+    "gullyrpc.xyz"
+   ],
+   [
+    "app-window",
+    "Gully RPC app",
+    "app.gullyrpc.xyz"
+   ]
+  ],
+  "topics": [
+   "rpc",
+   "proxy",
+   "erpc",
+   "evm",
+   "gully-rpc",
+   "gully-chain",
+   "load-balancer",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyrpc.xyz",
+  "description": "Gully RPC: Fault-tolerant EVM RPC proxy: the Gully RPC gateway that serves Gully Chain and every other network · fork of erpc/erpc (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "safe-smart-account",
+  "product": "multisig",
+  "pushedAt": "2026-11-07T00:09:06Z",
+  "title": [
+   "Safe contracts",
+   "on Gully Chain."
+  ],
+  "line": "The Safe multisig contracts behind Gully Multisig on Gully Chain.",
+  "fork": {
+   "upstream": "safe-fndn/safe-smart-account",
+   "owner": "safe-fndn",
+   "licence": "LGPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of safe-smart-account",
+    "LGPL-3.0 licence kept"
+   ],
+   [
+    "file-code",
+    "Multisig contracts",
+    "Solidity"
+   ],
+   [
+    "shield-check",
+    "Part of Gully Multisig",
+    "gullymultisig.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "safe",
+   "multisig",
+   "smart-account",
+   "solidity",
+   "gully-chain",
+   "gully-multisig",
+   "gully-labs"
+  ],
+  "homepage": "https://gullymultisig.xyz",
+  "description": "Gully Multisig: Safe multisig contracts deployed on Gully Chain (Gully Multisig) · fork of safe-fndn/safe-smart-account (LGPL-3.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "safe-infrastructure",
+  "product": "multisig",
+  "pushedAt": "2026-11-07T00:08:57Z",
+  "title": [
+   "Safe services",
+   "for Gully Multisig."
+  ],
+  "line": "The self-hosted Safe transaction service stack behind Gully Multisig.",
+  "fork": {
+   "upstream": "safe-global/safe-infrastructure",
+   "owner": "safe-global",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of safe-infrastructure",
+    "MIT licence kept"
+   ],
+   [
+    "server",
+    "Transaction service",
+    "Docker Compose"
+   ],
+   [
+    "shield-check",
+    "Part of Gully Multisig",
+    "gullymultisig.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "safe",
+   "multisig",
+   "docker-compose",
+   "infrastructure",
+   "gully-chain",
+   "gully-multisig",
+   "gully-labs"
+  ],
+  "homepage": "https://gullymultisig.xyz",
+  "description": "Gully Multisig: Self-hosted Safe transaction service stack behind Gully Multisig · fork of safe-global/safe-infrastructure (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "SimpleWebAuthn",
+  "product": "id",
+  "pushedAt": "2026-11-07T00:08:42Z",
+  "title": [
+   "Passkeys",
+   "for Gully ID."
+  ],
+  "line": "SimpleWebAuthn, the passkey libraries used by Gully ID.",
+  "fork": {
+   "upstream": "MasterKale/SimpleWebAuthn",
+   "owner": "MasterKale",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of MasterKale/SimpleWebAuthn",
+    "MIT licence kept"
+   ],
+   [
+    "key-round",
+    "Passkey libraries",
+    "WebAuthn"
+   ],
+   [
+    "fingerprint-pattern",
+    "Part of Gully ID",
+    "gullyid.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "gullyid.xyz/developers"
+   ]
+  ],
+  "topics": [
+   "webauthn",
+   "passkeys",
+   "typescript",
+   "authentication",
+   "gully-id",
+   "fido2",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyid.xyz",
+  "description": "Gully ID: SimpleWebAuthn, the passkey libraries used by Gully ID · fork of MasterKale/SimpleWebAuthn (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "hydra",
+  "product": "id",
+  "pushedAt": "2026-11-07T00:08:33Z",
+  "title": [
+   "OpenID Connect",
+   "for Gully ID."
+  ],
+  "line": "Ory Hydra, the OpenID Connect provider behind Gully ID.",
+  "fork": {
+   "upstream": "ory/hydra",
+   "owner": "ory",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of ory/hydra",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "lock-keyhole",
+    "OpenID Connect provider",
+    "OAuth 2.0"
+   ],
+   [
+    "fingerprint-pattern",
+    "Part of Gully ID",
+    "gullyid.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "gullyid.xyz/developers"
+   ]
+  ],
+  "topics": [
+   "oidc",
+   "oauth2",
+   "openid-connect",
+   "go",
+   "gully-id",
+   "identity",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyid.xyz",
+  "description": "Gully ID: Ory Hydra, the OpenID Connect provider behind Gully ID · fork of ory/hydra (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "zora-protocol",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:46:02Z",
+  "title": [
+   "Creator coins",
+   "on Gully Chain."
+  ],
+  "line": "Zora contracts and SDKs for creator coins on Gully Chain.",
+  "fork": {
+   "upstream": "ourzora/zora-protocol",
+   "owner": "ourzora",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of ourzora/zora-protocol",
+    "MIT licence kept"
+   ],
+   [
+    "coins",
+    "Creator coin contracts",
+    "Solidity + SDKs"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "zora",
+   "creator-coins",
+   "nft",
+   "solidity",
+   "gully-chain",
+   "l3",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Zora contracts and SDKs for creator coins on Gully Chain · fork of ourzora/zora-protocol (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "x402",
+  "product": "pay",
+  "pushedAt": "2026-11-06T22:45:52Z",
+  "title": [
+   "x402: payments",
+   "over HTTP."
+  ],
+  "line": "The x402 HTTP payments protocol, the base of Gully Pay settlement.",
+  "fork": {
+   "upstream": "x402-foundation/x402",
+   "owner": "x402-foundation",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of x402-foundation/x402",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "receipt",
+    "HTTP 402 payments",
+    "x402 protocol"
+   ],
+   [
+    "credit-card",
+    "Part of Gully Pay",
+    "gullypay.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "gullypay.xyz/docs"
+   ]
+  ],
+  "topics": [
+   "x402",
+   "payments",
+   "http-402",
+   "stablecoin",
+   "gully-pay",
+   "gully-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://gullypay.xyz",
+  "description": "Gully Pay: x402 HTTP payments protocol, the base of Gully Pay settlement on Gully Chain · fork of x402-foundation/x402 (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "vllm",
+  "product": "ai",
+  "pushedAt": "2026-11-06T22:45:31Z",
+  "title": [
+   "vLLM: the engine",
+   "behind Gully AI."
+  ],
+  "line": "vLLM, the inference engine that serves Gully AI.",
+  "fork": {
+   "upstream": "vllm-project/vllm",
+   "owner": "vllm-project",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of vllm-project/vllm",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "cpu",
+    "LLM inference",
+    "serving engine"
+   ],
+   [
+    "sparkles",
+    "Part of Gully AI",
+    "gullyai.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullyai.xyz"
+   ]
+  ],
+  "topics": [
+   "vllm",
+   "llm",
+   "inference",
+   "python",
+   "gully-ai",
+   "gpu",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyai.xyz",
+  "description": "Gully AI: vLLM, the inference engine that serves Gully AI · fork of vllm-project/vllm (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "VengeanceUI",
+  "product": "labs",
+  "pushedAt": "2026-11-06T22:45:09Z",
+  "title": [
+   "Animated UI",
+   "for the Gully sites."
+  ],
+  "line": "Animated landing-page UI components used on the Gully sites.",
+  "fork": {
+   "upstream": "Ashutoshx11/VengeanceUI",
+   "owner": "Ashutoshx11",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Ashutoshx11/VengeanceUI",
+    "MIT licence kept"
+   ],
+   [
+    "sparkles",
+    "Animated components",
+    "React"
+   ],
+   [
+    "layout-grid",
+    "Part of Gully Labs",
+    "gullylabs.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullylabs.xyz"
+   ]
+  ],
+  "topics": [
+   "react",
+   "ui-components",
+   "landing-page",
+   "animation",
+   "gully-labs",
+   "tailwindcss"
+  ],
+  "homepage": "https://gullylabs.xyz",
+  "description": "Gully Labs: Animated landing-page UI components used on the Gully sites · fork of Ashutoshx7/VengeanceUI (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "v3-staker",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:44:59Z",
+  "title": [
+   "Liquidity mining",
+   "for Gully Swap."
+  ],
+  "line": "The liquidity mining contract for Gully Swap pools.",
+  "fork": {
+   "upstream": "Uniswap/v3-staker",
+   "owner": "Uniswap",
+   "licence": "GPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/v3-staker",
+    "GPL-3.0 licence kept"
+   ],
+   [
+    "sprout",
+    "Liquidity mining",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap-v3",
+   "staking",
+   "liquidity-mining",
+   "solidity",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Liquidity mining contract for Gully Swap pools · fork of Uniswap/v3-staker (GPL-3.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "v3-sdk",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:44:51Z",
+  "title": [
+   "Uniswap v3 SDK",
+   "for Gully Swap."
+  ],
+  "line": "The Uniswap v3 TypeScript SDK used by Gully Swap.",
+  "fork": {
+   "upstream": "Uniswap/v3-sdk",
+   "owner": "Uniswap",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/v3-sdk",
+    "MIT licence kept"
+   ],
+   [
+    "braces",
+    "TypeScript SDK",
+    "pools, routes"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap-v3",
+   "sdk",
+   "typescript",
+   "amm",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Uniswap v3 TypeScript SDK used by Gully Swap · fork of Uniswap/v3-sdk (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "v3-periphery",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:44:42Z",
+  "title": [
+   "Positions and router",
+   "for Gully Swap."
+  ],
+  "line": "Uniswap v3 periphery: positions and router for Gully Swap.",
+  "fork": {
+   "upstream": "Uniswap/v3-periphery",
+   "owner": "Uniswap",
+   "licence": "GPL-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/v3-periphery",
+    "GPL-2.0 licence kept"
+   ],
+   [
+    "route",
+    "Positions + router",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap-v3",
+   "dex",
+   "solidity",
+   "amm",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Uniswap v3 periphery: positions and router for Gully Swap · fork of Uniswap/v3-periphery (GPL-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "v3-core",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:44:29Z",
+  "title": [
+   "The AMM pools",
+   "behind Gully Swap."
+  ],
+  "line": "Uniswap v3 core pools: the AMM behind Gully Swap.",
+  "fork": {
+   "upstream": "Uniswap/v3-core",
+   "owner": "Uniswap",
+   "licence": "BUSL-1.1"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/v3-core",
+    "BUSL-1.1 licence kept"
+   ],
+   [
+    "droplets",
+    "Concentrated liquidity",
+    "AMM pools"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap-v3",
+   "amm",
+   "dex",
+   "solidity",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Uniswap v3 core pools: the AMM behind Gully Swap · fork of Uniswap/v3-core (BUSL-1.1)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "unity-builder",
+  "product": "studio",
+  "pushedAt": "2026-11-06T22:44:19Z",
+  "title": [
+   "Unity builds",
+   "in CI."
+  ],
+  "line": "The GitHub Action that builds Gully Studio Unity games in CI.",
+  "fork": {
+   "upstream": "game-ci/unity-builder",
+   "owner": "game-ci",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of game-ci/unity-builder",
+    "MIT licence kept"
+   ],
+   [
+    "hammer",
+    "Unity build action",
+    "GitHub Actions"
+   ],
+   [
+    "gamepad-2",
+    "Part of Gully Studio",
+    "gullystudio.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullystudio.xyz"
+   ]
+  ],
+  "topics": [
+   "unity",
+   "github-actions",
+   "ci",
+   "gamedev",
+   "gully-studio",
+   "game-ci",
+   "gully-labs"
+  ],
+  "homepage": "https://gullystudio.xyz",
+  "description": "Gully Studio: GitHub Action that builds Gully Studio Unity games in CI · fork of game-ci/unity-builder (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "token-bridge-contracts",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:44:12Z",
+  "title": [
+   "Token bridge",
+   "contracts."
+  ],
+  "line": "Token bridge contracts between Gully Chain and its parent chain.",
+  "fork": {
+   "upstream": "OffchainLabs/token-bridge-contracts",
+   "owner": "OffchainLabs",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of token-bridge-contracts",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "arrow-left-right",
+    "Token bridge",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "arbitrum",
+   "bridge",
+   "solidity",
+   "orbit",
+   "gully-chain",
+   "l3",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Token bridge contracts between Gully Chain and its parent chain · fork of OffchainLabs/token-bridge-contracts (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "swap-router-contracts",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:44:03Z",
+  "title": [
+   "Swap router",
+   "for Gully Swap."
+  ],
+  "line": "The swap router contracts for Gully Swap.",
+  "fork": {
+   "upstream": "Uniswap/swap-router-contracts",
+   "owner": "Uniswap",
+   "licence": "GPL-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of swap-router-contracts",
+    "GPL-2.0 licence kept"
+   ],
+   [
+    "route",
+    "Swap router",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap-v3",
+   "router",
+   "solidity",
+   "dex",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Swap router contracts for Gully Swap · fork of Uniswap/swap-router-contracts (GPL-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "stylus-sdk-rs",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:43:55Z",
+  "title": [
+   "Stylus SDK:",
+   "Rust contracts."
+  ],
+  "line": "The Stylus SDK for Rust smart contracts on Gully Chain.",
+  "fork": {
+   "upstream": "OffchainLabs/stylus-sdk-rs",
+   "owner": "OffchainLabs",
+   "licence": null
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of OffchainLabs/stylus-sdk-rs",
+    "upstream terms kept"
+   ],
+   [
+    "code",
+    "Rust smart contracts",
+    "Stylus + WASM"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "stylus",
+   "rust",
+   "wasm",
+   "smart-contracts",
+   "arbitrum",
+   "gully-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Chain Kit: Stylus SDK for Rust smart contracts on Gully Chain · fork of OffchainLabs/stylus-sdk-rs (no licence file)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "stylus-hello-world",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:43:48Z",
+  "title": [
+   "Stylus starter:",
+   "your first Rust contract."
+  ],
+  "line": "A starter Stylus (Rust) contract for Gully Chain.",
+  "fork": {
+   "upstream": "OffchainLabs/stylus-hello-world",
+   "owner": "OffchainLabs",
+   "licence": null
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of stylus-hello-world",
+    "upstream terms kept"
+   ],
+   [
+    "rocket",
+    "Starter contract",
+    "Rust"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "stylus",
+   "rust",
+   "template",
+   "smart-contracts",
+   "arbitrum",
+   "gully-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Chain Kit: starter Stylus (Rust) contract for Gully Chain · fork of OffchainLabs/stylus-hello-world (no licence file)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "sourcify",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:43:39Z",
+  "title": [
+   "Source verification",
+   "for Gully Chain."
+  ],
+  "line": "Contract source verification for Gully Chain.",
+  "fork": {
+   "upstream": "argotorg/sourcify",
+   "owner": "argotorg",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of argotorg/sourcify",
+    "MIT licence kept"
+   ],
+   [
+    "badge-check",
+    "Contract verification",
+    "verify.gullychain.xyz"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "sourcify",
+   "verification",
+   "solidity",
+   "smart-contracts",
+   "gully-chain",
+   "evm",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Contract source verification for Gully Chain · fork of argotorg/sourcify (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "sdk-core",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:43:15Z",
+  "title": [
+   "SDK primitives",
+   "for Gully Swap."
+  ],
+  "line": "Shared Uniswap SDK primitives used by Gully Swap.",
+  "fork": {
+   "upstream": "Uniswap/sdk-core",
+   "owner": "Uniswap",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/sdk-core",
+    "MIT licence kept"
+   ],
+   [
+    "braces",
+    "SDK primitives",
+    "TypeScript"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap",
+   "sdk",
+   "typescript",
+   "defi",
+   "gully-chain",
+   "evm",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Shared Uniswap SDK primitives used by Gully Swap · fork of Uniswap/sdk-core (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "safe-singleton-factory",
+  "product": "multisig",
+  "pushedAt": "2026-11-06T22:42:49Z",
+  "title": [
+   "Deterministic deploys",
+   "for Safe contracts."
+  ],
+  "line": "The deterministic deployment factory for Safe contracts on Gully Chain.",
+  "fork": {
+   "upstream": "safe-fndn/safe-singleton-factory",
+   "owner": "safe-fndn",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of safe-singleton-factory",
+    "MIT licence kept"
+   ],
+   [
+    "factory",
+    "Singleton factory",
+    "CREATE2"
+   ],
+   [
+    "shield-check",
+    "Part of Gully Multisig",
+    "gullymultisig.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "safe",
+   "create2",
+   "deployment",
+   "solidity",
+   "gully-chain",
+   "gully-multisig",
+   "gully-labs"
+  ],
+  "homepage": "https://gullymultisig.xyz",
+  "description": "Gully Multisig: Deterministic deployment factory for Safe contracts on Gully Chain · fork of safe-fndn/safe-singleton-factory (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "safe-modules",
+  "product": "multisig",
+  "pushedAt": "2026-11-06T22:42:44Z",
+  "title": [
+   "Modules for",
+   "Safe accounts."
+  ],
+  "line": "Modules for Safe smart accounts on Gully Chain.",
+  "fork": {
+   "upstream": "safe-fndn/safe-modules",
+   "owner": "safe-fndn",
+   "licence": "LGPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of safe-fndn/safe-modules",
+    "LGPL-3.0 licence kept"
+   ],
+   [
+    "puzzle",
+    "Safe modules",
+    "Solidity"
+   ],
+   [
+    "shield-check",
+    "Part of Gully Multisig",
+    "gullymultisig.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "safe",
+   "modules",
+   "solidity",
+   "smart-account",
+   "gully-chain",
+   "gully-multisig",
+   "gully-labs"
+  ],
+  "homepage": "https://gullymultisig.xyz",
+  "description": "Gully Multisig: Modules for Safe smart accounts on Gully Chain · fork of safe-fndn/safe-modules (LGPL-3.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "Qwen3.8",
+  "product": "ai",
+  "pushedAt": "2026-11-06T22:42:34Z",
+  "title": [
+   "Qwen: the open",
+   "weights we serve."
+  ],
+  "line": "The Qwen model series, the open weights Gully AI serves.",
+  "fork": {
+   "upstream": "QwenLM/Qwen3.8",
+   "owner": "QwenLM",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of QwenLM/Qwen3.8",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "brain",
+    "Open-weight models",
+    "Qwen"
+   ],
+   [
+    "sparkles",
+    "Part of Gully AI",
+    "gullyai.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullyai.xyz"
+   ]
+  ],
+  "topics": [
+   "qwen",
+   "llm",
+   "open-weights",
+   "gully-ai",
+   "ai",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyai.xyz",
+  "description": "Gully AI: Qwen model series, the open weights Gully AI serves · fork of QwenLM/Qwen3.8 (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "quilkin",
+  "product": "studio",
+  "pushedAt": "2026-11-06T22:42:13Z",
+  "title": [
+   "UDP proxy for",
+   "game servers."
+  ],
+  "line": "The UDP proxy for Gully Studio game servers.",
+  "fork": {
+   "upstream": "EmbarkStudios/quilkin",
+   "owner": "EmbarkStudios",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of EmbarkStudios/quilkin",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "radio",
+    "UDP proxy",
+    "Rust"
+   ],
+   [
+    "gamepad-2",
+    "Part of Gully Studio",
+    "gullystudio.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullystudio.xyz"
+   ]
+  ],
+  "topics": [
+   "udp-proxy",
+   "game-servers",
+   "rust",
+   "gamedev",
+   "gully-studio",
+   "networking",
+   "gully-labs"
+  ],
+  "homepage": "https://gullystudio.xyz",
+  "description": "Gully Studio: UDP proxy for Gully Studio game servers · fork of EmbarkStudios/quilkin (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "permit2",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:41:58Z",
+  "title": [
+   "Permit2",
+   "approvals."
+  ],
+  "line": "Permit2 signature-based token approvals on Gully Chain.",
+  "fork": {
+   "upstream": "Uniswap/permit2",
+   "owner": "Uniswap",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/permit2",
+    "MIT licence kept"
+   ],
+   [
+    "pen-line",
+    "Signature approvals",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "permit2",
+   "approvals",
+   "solidity",
+   "erc20",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Permit2 signature-based token approvals on Gully Chain · fork of Uniswap/permit2 (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "Open-Sora",
+  "product": "ai",
+  "pushedAt": "2026-11-06T22:41:32Z",
+  "title": [
+   "Open video",
+   "generation."
+  ],
+  "line": "Open-Sora, open video generation evaluated for Gully AI.",
+  "fork": {
+   "upstream": "hpcaitech/Open-Sora",
+   "owner": "hpcaitech",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of hpcaitech/Open-Sora",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "clapperboard",
+    "Video generation",
+    "evaluated"
+   ],
+   [
+    "sparkles",
+    "Part of Gully AI",
+    "gullyai.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullyai.xyz"
+   ]
+  ],
+  "topics": [
+   "video-generation",
+   "diffusion",
+   "python",
+   "gully-ai",
+   "ai",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyai.xyz",
+  "description": "Gully AI: Open-Sora, open video generation evaluated for Gully AI · fork of hpcaitech/Open-Sora (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "open-match",
+  "product": "studio",
+  "pushedAt": "2026-11-06T22:40:49Z",
+  "title": [
+   "Matchmaking",
+   "for Gully games."
+  ],
+  "line": "Matchmaking for Gully Studio games.",
+  "fork": {
+   "upstream": "googleforgames/open-match",
+   "owner": "googleforgames",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of googleforgames/open-match",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "users",
+    "Matchmaking",
+    "Kubernetes"
+   ],
+   [
+    "gamepad-2",
+    "Part of Gully Studio",
+    "gullystudio.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullystudio.xyz"
+   ]
+  ],
+  "topics": [
+   "matchmaking",
+   "kubernetes",
+   "multiplayer",
+   "gamedev",
+   "gully-studio",
+   "go",
+   "gully-labs"
+  ],
+  "homepage": "https://gullystudio.xyz",
+  "description": "Gully Studio: Matchmaking for Gully Studio games · fork of googleforgames/open-match (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "openclaw",
+  "product": "ai",
+  "pushedAt": "2026-11-06T22:40:34Z",
+  "title": [
+   "A self-hosted",
+   "assistant runtime."
+  ],
+  "line": "OpenClaw, the self-hosted AI assistant runtime evaluated for Gully AI agents.",
+  "fork": {
+   "upstream": "openclaw/openclaw",
+   "owner": "openclaw",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of openclaw/openclaw",
+    "MIT licence kept"
+   ],
+   [
+    "bot",
+    "Assistant runtime",
+    "evaluated"
+   ],
+   [
+    "sparkles",
+    "Part of Gully AI",
+    "gullyai.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullyai.xyz"
+   ]
+  ],
+  "topics": [
+   "ai-agents",
+   "assistant",
+   "self-hosted",
+   "gully-ai",
+   "ai",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyai.xyz",
+  "description": "Gully AI: OpenClaw, the self-hosted AI assistant runtime evaluated for Gully AI agents · fork of openclaw/openclaw (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "nakama",
+  "product": "studio",
+  "pushedAt": "2026-11-06T22:40:25Z",
+  "title": [
+   "The game backend",
+   "for Gully Studio."
+  ],
+  "line": "Multiplayer, leaderboards and chat for Gully Studio games.",
+  "fork": {
+   "upstream": "heroiclabs/nakama",
+   "owner": "heroiclabs",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of heroiclabs/nakama",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "trophy",
+    "Game backend",
+    "multiplayer, leaderboards"
+   ],
+   [
+    "gamepad-2",
+    "Part of Gully Studio",
+    "gullystudio.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullystudio.xyz"
+   ]
+  ],
+  "topics": [
+   "game-backend",
+   "multiplayer",
+   "leaderboards",
+   "go",
+   "gully-studio",
+   "gamedev",
+   "gully-labs"
+  ],
+  "homepage": "https://gullystudio.xyz",
+  "description": "Gully Studio: Game backend for Gully Studio: multiplayer, leaderboards, chat · fork of heroiclabs/nakama (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "multicall3",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:40:20Z",
+  "title": [
+   "Multicall3",
+   "on Gully Chain."
+  ],
+  "line": "Aggregated contract calls, deployed on Gully Chain.",
+  "fork": {
+   "upstream": "mds1/multicall3",
+   "owner": "mds1",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of mds1/multicall3",
+    "MIT licence kept"
+   ],
+   [
+    "layers",
+    "Batched calls",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "multicall",
+   "multicall3",
+   "solidity",
+   "rpc",
+   "gully-chain",
+   "evm",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Multicall3: aggregated contract calls, deployed on Gully Chain · fork of mds1/multicall3 (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "Mirror",
+  "product": "studio",
+  "pushedAt": "2026-11-06T22:40:13Z",
+  "title": [
+   "Unity networking",
+   "for Gully games."
+  ],
+  "line": "Unity networking for Gully Studio games.",
+  "fork": {
+   "upstream": "MirrorNetworking/Mirror",
+   "owner": "MirrorNetworking",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of MirrorNetworking/Mirror",
+    "MIT licence kept"
+   ],
+   [
+    "wifi",
+    "Unity networking",
+    "C#"
+   ],
+   [
+    "gamepad-2",
+    "Part of Gully Studio",
+    "gullystudio.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullystudio.xyz"
+   ]
+  ],
+  "topics": [
+   "unity",
+   "networking",
+   "multiplayer",
+   "csharp",
+   "gully-studio",
+   "gamedev",
+   "gully-labs"
+  ],
+  "homepage": "https://gullystudio.xyz",
+  "description": "Gully Studio: Unity networking for Gully Studio games · fork of MirrorNetworking/Mirror (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "l2beat",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:40:03Z",
+  "title": [
+   "L2 and L3",
+   "research."
+  ],
+  "line": "L2 and L3 analytics and research; the Gully Chain listing.",
+  "fork": {
+   "upstream": "l2beat/l2beat",
+   "owner": "l2beat",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of l2beat/l2beat",
+    "MIT licence kept"
+   ],
+   [
+    "chart-line",
+    "Rollup analytics",
+    "L2BEAT listing"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "l2beat",
+   "analytics",
+   "research",
+   "rollups",
+   "gully-chain",
+   "l3",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: L2 and L3 analytics and research; the Gully Chain listing · fork of l2beat/l2beat (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "kernel-7579-plugins",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:39:51Z",
+  "title": [
+   "Plugins for",
+   "smart accounts."
+  ],
+  "line": "Validators, executors and hooks for Kernel smart accounts on Gully Chain.",
+  "fork": {
+   "upstream": "zerodevapp/kernel-7579-plugins",
+   "owner": "zerodevapp",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of kernel-7579-plugins",
+    "MIT licence kept"
+   ],
+   [
+    "puzzle",
+    "Account plugins",
+    "ERC-7579"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "account-abstraction",
+   "erc-7579",
+   "plugins",
+   "solidity",
+   "gully-chain",
+   "smart-accounts",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Validators, executors and hooks for Kernel smart accounts on Gully Chain · fork of zerodevapp/kernel-7579-plugins (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "kernel",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:39:34Z",
+  "title": [
+   "Smart accounts",
+   "behind profile wallets."
+  ],
+  "line": "ERC-7579 modular smart accounts: the contracts behind Gully Chain profile wallets.",
+  "fork": {
+   "upstream": "zerodevapp/kernel",
+   "owner": "zerodevapp",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of zerodevapp/kernel",
+    "MIT licence kept"
+   ],
+   [
+    "wallet",
+    "Modular smart accounts",
+    "ERC-7579"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "account-abstraction",
+   "erc-7579",
+   "smart-accounts",
+   "solidity",
+   "gully-chain",
+   "erc-4337",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: ERC-7579 modular smart accounts: the contracts behind Gully Chain profile wallets · fork of zerodevapp/kernel (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "hyperlane-registry",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:39:24Z",
+  "title": [
+   "Hyperlane registry,",
+   "Gully Chain included."
+  ],
+  "line": "Hyperlane chain and warp route configs, including Gully Chain.",
+  "fork": {
+   "upstream": "hyperlane-xyz/hyperlane-registry",
+   "owner": "hyperlane-xyz",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of hyperlane-registry",
+    "MIT licence kept"
+   ],
+   [
+    "database",
+    "Chain + route configs",
+    "YAML"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "hyperlane",
+   "registry",
+   "interoperability",
+   "configs",
+   "gully-chain",
+   "warp-routes",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Hyperlane chain and warp route configs, including Gully Chain · fork of hyperlane-xyz/hyperlane-registry (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "hyperlane-monorepo",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:39:14Z",
+  "title": [
+   "Interchain messaging",
+   "for Gully Chain."
+  ],
+  "line": "Hyperlane core, SDK and infrastructure connecting Gully Chain to other chains.",
+  "fork": {
+   "upstream": "hyperlane-xyz/hyperlane-monorepo",
+   "owner": "hyperlane-xyz",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of hyperlane-monorepo",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "send",
+    "Interchain messaging",
+    "core, SDK, agents"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "hyperlane",
+   "interchain",
+   "messaging",
+   "interoperability",
+   "gully-chain",
+   "bridge",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Hyperlane interchain messaging core, SDK and infrastructure connecting Gully Chain to other chains · fork of hyperlane-xyz/hyperlane-monorepo (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "grafana",
+  "product": "rpc",
+  "pushedAt": "2026-11-06T22:37:16Z",
+  "title": [
+   "Dashboards for",
+   "Gully RPC."
+  ],
+  "line": "Grafana, the dashboards behind Gully RPC node and gateway monitoring.",
+  "fork": {
+   "upstream": "grafana/grafana",
+   "owner": "grafana",
+   "licence": "AGPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of grafana/grafana",
+    "AGPL-3.0 licence kept"
+   ],
+   [
+    "gauge",
+    "Monitoring dashboards",
+    "nodes + gateway"
+   ],
+   [
+    "server",
+    "Part of Gully RPC",
+    "gullyrpc.xyz"
+   ],
+   [
+    "app-window",
+    "Gully RPC app",
+    "app.gullyrpc.xyz"
+   ]
+  ],
+  "topics": [
+   "grafana",
+   "monitoring",
+   "observability",
+   "dashboards",
+   "gully-rpc",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyrpc.xyz",
+  "description": "Gully RPC: Grafana, the dashboards behind Gully RPC node and gateway monitoring · fork of grafana/grafana (AGPL-3.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "ethernal",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:37:07Z",
+  "title": [
+   "Ethernal block",
+   "explorer."
+  ],
+  "line": "The Ethernal block explorer for Gully Chain.",
+  "fork": {
+   "upstream": "tryethernal/ethernal",
+   "owner": "tryethernal",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of tryethernal/ethernal",
+    "MIT licence kept"
+   ],
+   [
+    "search",
+    "Block explorer",
+    "Vue + indexer"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "block-explorer",
+   "indexer",
+   "vue",
+   "evm",
+   "gully-chain",
+   "explorer",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Ethernal block explorer for Gully Chain · fork of tryethernal/ethernal (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "ens-contracts",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:36:48Z",
+  "title": [
+   ".gully names",
+   "on Gully Chain."
+  ],
+  "line": "The ENS contracts behind .gully names on Gully Chain.",
+  "fork": {
+   "upstream": "ensdomains/ens-contracts",
+   "owner": "ensdomains",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of ensdomains/ens-contracts",
+    "MIT licence kept"
+   ],
+   [
+    "at-sign",
+    "Name service",
+    "Solidity"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "ens",
+   "naming",
+   "solidity",
+   "domains",
+   "gully-chain",
+   "evm",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: ENS contracts behind .gully names on Gully Chain · fork of ensdomains/ens-contracts (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "deploy-v3",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:36:31Z",
+  "title": [
+   "Deploy Gully Swap",
+   "in one run."
+  ],
+  "line": "The CLI that deploys Uniswap v3 (Gully Swap) to Gully Chain.",
+  "fork": {
+   "upstream": "Uniswap/deploy-v3",
+   "owner": "Uniswap",
+   "licence": "GPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of Uniswap/deploy-v3",
+    "GPL-3.0 licence kept"
+   ],
+   [
+    "terminal",
+    "Deploy CLI",
+    "TypeScript"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "uniswap-v3",
+   "deployment",
+   "cli",
+   "dex",
+   "gully-chain",
+   "defi",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: CLI that deploys Uniswap v3 (Gully Swap) to Gully Chain · fork of Uniswap/deploy-v3 (GPL-3.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "ColossalAI",
+  "product": "ai",
+  "pushedAt": "2026-11-06T22:36:16Z",
+  "title": [
+   "Training and",
+   "fine-tuning."
+  ],
+  "line": "Colossal-AI, distributed training and fine-tuning for Gully AI models.",
+  "fork": {
+   "upstream": "hpcaitech/ColossalAI",
+   "owner": "hpcaitech",
+   "licence": "Apache-2.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of hpcaitech/ColossalAI",
+    "Apache-2.0 licence kept"
+   ],
+   [
+    "cpu",
+    "Distributed training",
+    "Python"
+   ],
+   [
+    "sparkles",
+    "Part of Gully AI",
+    "gullyai.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullyai.xyz"
+   ]
+  ],
+  "topics": [
+   "deep-learning",
+   "llm",
+   "training",
+   "fine-tuning",
+   "gully-ai",
+   "python",
+   "gully-labs"
+  ],
+  "homepage": "https://gullyai.xyz",
+  "description": "Gully AI: Colossal-AI, distributed training and fine-tuning for Gully AI models · fork of hpcaitech/ColossalAI (Apache-2.0)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "chains-1",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:36:07Z",
+  "title": [
+   "Chain registry:",
+   "listing copy."
+  ],
+  "line": "A second working copy of the EVM chain registry (chainid.network), used for Gully Chain listing PRs.",
+  "fork": {
+   "upstream": "ethereum-lists/chains",
+   "owner": "ethereum-lists",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of ethereum-lists/chains",
+    "MIT licence kept"
+   ],
+   [
+    "list",
+    "Chain metadata",
+    "chainid.network"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "chain-registry",
+   "evm",
+   "chainlist",
+   "metadata",
+   "gully-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Second working copy of the EVM chain metadata registry, used for Gully Chain listing PRs · fork of ethereum-lists/chains (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "chains",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:35:44Z",
+  "title": [
+   "Chain registry,",
+   "Gully Chain listed."
+  ],
+  "line": "The EVM chain metadata registry (chainid.network), used to list Gully Chain.",
+  "fork": {
+   "upstream": "ethereum-lists/chains",
+   "owner": "ethereum-lists",
+   "licence": "MIT"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of ethereum-lists/chains",
+    "MIT licence kept"
+   ],
+   [
+    "list",
+    "Chain metadata",
+    "chainid.network"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "chain-registry",
+   "evm",
+   "chainlist",
+   "metadata",
+   "gully-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: EVM chain metadata registry (chainid.network), used to list Gully Chain · fork of ethereum-lists/chains (MIT)"
+ },
+ {
+  "org": "gully-labs",
+  "kind": "fork",
+  "repo": "chainlist",
+  "product": "chain",
+  "pushedAt": "2026-11-06T22:35:36Z",
+  "title": [
+   "Chainlist,",
+   "Gully Chain included."
+  ],
+  "line": "The chain and RPC registry, including Gully Chain.",
+  "fork": {
+   "upstream": "DefiLlama/chainlist",
+   "owner": "DefiLlama",
+   "licence": "GPL-3.0"
+  },
+  "panel": "Where it fits",
+  "panelRight": "Gully Chain Testnet",
+  "steps": [
+   [
+    "git-fork",
+    "Fork of DefiLlama/chainlist",
+    "GPL-3.0 licence kept"
+   ],
+   [
+    "list",
+    "Chain + RPC registry",
+    "chainlist"
+   ],
+   [
+    "blocks",
+    "Part of Gully Chain",
+    "gullychain.xyz"
+   ],
+   [
+    "book-open",
+    "Docs",
+    "docs.gullychain.xyz"
+   ]
+  ],
+  "topics": [
+   "chainlist",
+   "rpc",
+   "registry",
+   "evm",
+   "gully-chain",
+   "gully-labs"
+  ],
+  "homepage": "https://gullychain.xyz",
+  "description": "Gully Chain: Chain and RPC registry, including Gully Chain · fork of DefiLlama/chainlist (GPL-3.0)"
+ }
+]
