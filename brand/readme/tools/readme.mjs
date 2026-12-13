@@ -37,10 +37,9 @@ export function block(r) {
   if (bd.ci) badges.push(`  <a href="https://github.com/${r.org}/${r.repo}/actions/workflows/${bd.ci}"><img alt="CI" src="https://github.com/${r.org}/${r.repo}/actions/workflows/${bd.ci}/badge.svg"></a>`);
   if (badges.length) L.push('<p align="center">', ...badges, '</p>');
   if (r.kind === 'owned') {
-    L.push('', '| | |', '|---|---|',
-      `| **What it is** | ${r.what} |`,
-      `| **Install** | \`${r.install}\`${r.installNote ? ` (${r.installNote})` : ''} |`,
-      `| **First call** | \`${r.first}\`${r.firstNote ? `: ${r.firstNote}` : ''} |`);
+    L.push('', `**What it is:** ${r.what}  `,
+      `**Install:** \`${r.install}\`${r.installNote ? ` (${r.installNote})` : ''}  `,
+      `**First call:** \`${r.first}\`${r.firstNote ? `: ${r.firstNote}` : ''}`);
   } else {
     const f = r.fork;
     const lic = f.licence ? `Used under its ${f.licence} licence; the upstream LICENSE, copyright and attribution notices are kept unchanged.` : 'The upstream publishes no licence file, so all rights stay with the upstream authors.';
