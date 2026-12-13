@@ -46,9 +46,7 @@
    "bot",
    "github"
   ],
-  "badges": {
-   "license": "license"
-  },
+  "badges": {},
   "topics": [
    "gully-labs",
    "website",
@@ -122,7 +120,7 @@
    "gully-labs"
   ],
   "homepage": "https://docs.gullychain.xyz/mcp-server/",
-  "description": "Gully MCP: read-only Model Context Protocol server for the Gully ecosystem (Gully Chain, Gully RPC, Gully Core, Holder Map, Gully Security). Nothing signs or sends."
+  "description": "Gully Labs MCP server: read-only Model Context Protocol server for the Gully ecosystem (Gully Chain, Gully RPC, Gully Core, Holder Map, Gully Security). Nothing signs or sends."
  },
  {
   "org": "gully-labs",
@@ -185,7 +183,7 @@
    "web3"
   ],
   "homepage": "https://docs.gullychain.xyz/",
-  "description": "Gully devtools: the gully CLI, a VS Code / Cursor extension, a GitHub App and a desktop app. MIT"
+  "description": "Gully Labs devtools: the gully CLI, a VS Code / Cursor extension, a GitHub App and a desktop app. MIT"
  },
  {
   "org": "gully-labs",
