@@ -14,7 +14,7 @@ write('previews/gully-labs/.github.svg', banner(ORG, 'dark', 'preview'));
 
 // official marks, served next to the art for the product grid (byte-identical copies)
 const MK = (dir, f) => `${raw}/marks/${dir}/${f}`;
-const pic = (dark, light, alt) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${dark}"><img src="${light}" height="40" alt="${alt}"></picture>`;
+const pic = (dark, light, alt) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${dark}"><img src="${light}" width="40" height="40" alt="${alt}"></picture>`;
 const ROWS = [
   ['Gully Labs', pic(MK('labs', 'mark-reversed.svg'), MK('labs', 'mark-color.svg'), 'Gully Labs'), 'The parent brand: the hub for every product, the docs and the app.', 'https://gullylabs.xyz', 'labs'],
   ['Gully Core', pic(MK('core', 'gully-core-icon-transparent-light.svg'), MK('core', 'gully-core-icon-transparent-dark.svg'), 'Gully Core'), 'Launchpads, DEXes and markets on one shared core.', 'https://gullycore.xyz', 'core'],
