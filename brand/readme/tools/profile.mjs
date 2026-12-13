@@ -32,7 +32,7 @@ const ROWS = [
 ];
 const byProduct = {};
 for (const r of REPOS) (byProduct[r.product] ||= []).push(r);
-const repoLinks = (p) => (byProduct[p] || []).map((r) => `[${r.repo}](https://github.com/gully-labs/${r.repo})`).join(', ') || '<sub>none public</sub>';
+const repoLinks = (p) => (byProduct[p] || []).map((r) => `[${r.repo}](https://github.com/gully-labs/${r.repo})`).join(', ') || "none public";
 const btn = (b) => `  <a href="${b.href}"><picture><source media="(prefers-color-scheme: dark)" srcset="${raw}/buttons/labs/${b.id}-dark.svg"><img alt="${b.alt}" src="${raw}/buttons/labs/${b.id}-light.svg" height="40"></picture></a>`;
 const ban = `${raw}/banners/org`;
 const md = [
@@ -45,8 +45,8 @@ const md = [
   '  </picture>', '</a>', '',
   '<p align="center">', ...['site', 'docs', 'status', 'x', 'news', 'bot', 'npm'].map((id) => btn(LINKS['gully-labs'].labs.find((b) => b.id === id))), '</p>', '',
   '## Products', '',
-  '| | Product | What it is | Public repos |', '|---|---|---|---|',
-  ...ROWS.map(([n, m, w, u, p]) => `| <a href="${u}">${m}</a> | **[${n}](${u})** | ${w} | ${p ? repoLinks(p) : n === 'RouterHouse' ? '[routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk), [examples](https://github.com/routerhouse/examples)' : '<sub>none public</sub>'} |`),
+  '| Product | What it is |', '|---|---|',
+  ...ROWS.map(([n, m, w, u, p]) => `| <a href="${u}">${m}</a><br>**[${n}](${u})** | ${w}<br><sub>Repos: ${p ? repoLinks(p) : n === 'RouterHouse' ? '[routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk), [examples](https://github.com/routerhouse/examples)' : 'none public'}</sub> |`),
   '',
   'Gully Chain is on testnet (chain 485590); its mainnet is not live yet. Forks keep their upstream licence and notices; each fork\'s README names the upstream and says what we use it for. They are not affiliated with or endorsed by their upstream authors.',
   '',
