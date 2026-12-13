@@ -1,106 +1,41 @@
+<!-- Generated: brand/readme/tools (profile.mjs). Art: brand/readme. -->
+<a href="https://gullylabs.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/org-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/org-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/org-dark.svg">
+    <img alt="Gully Labs. You think it, we ship it. Gully Labs builds onchain products and the infrastructure under them, and runs them itself." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/org-light.svg" width="100%">
+  </picture>
+</a>
+
 <p align="center">
-  <a href="https://gullylabs.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/gully-labs-logotype-color.svg">
-      <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/gully-labs-logotype-reversed.svg" width="464" height="84" alt="Gully Labs — You Think It, We Ship It.">
-    </picture>
-  </a>
+  <a href="https://gullylabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/site-dark.svg"><img alt="Website: gullylabs.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/site-light.svg" height="40"></picture></a>
+  <a href="https://docs.gullylabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/docs-dark.svg"><img alt="Docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/docs-light.svg" height="40"></picture></a>
+  <a href="https://status.gullylabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/status-dark.svg"><img alt="Status page" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/status-light.svg" height="40"></picture></a>
+  <a href="https://x.com/Gully_Labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/x-dark.svg"><img alt="Gully Labs on X" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/x-light.svg" height="40"></picture></a>
+  <a href="https://t.me/GullyLabsNews"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/news-dark.svg"><img alt="Gully Labs news on Telegram" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/news-light.svg" height="40"></picture></a>
+  <a href="https://t.me/GullyLabsBot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/bot-dark.svg"><img alt="Gully Labs bot on Telegram" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/bot-light.svg" height="40"></picture></a>
+  <a href="https://www.npmjs.com/org/gullylabs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/npm-dark.svg"><img alt="@gullylabs on npm" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/npm-light.svg" height="40"></picture></a>
 </p>
-
-<h3 align="center">You Think It, We Ship It.</h3>
-
-<p align="center">
-  <a href="https://gullylabs.xyz"><img src="https://img.shields.io/badge/gullylabs.xyz-3754A0?style=for-the-badge&labelColor=0E1C38&logo=googlechrome&logoColor=F1F3F8" alt="Website"></a>
-  <a href="https://docs.gullylabs.xyz"><img src="https://img.shields.io/badge/Docs-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=readthedocs&logoColor=6F8DDF" alt="Docs"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://t.me/GullyChain"><img src="https://img.shields.io/badge/Telegram-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://blog.gullylabs.xyz"><img src="https://img.shields.io/badge/Blog-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=ghost&logoColor=6F8DDF" alt="Blog"></a>
-</p>
-
-Gully Labs builds onchain products and the infrastructure under them, runs them itself, and measures every one of them live.
 
 ## Products
 
-| | Product | What it is | Website | Key public repos |
-|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gully-labs-icon-512.png" height="40" alt="Gully Labs"> | **Gully Labs** | The parent brand: the hub for every product, the app, the docs, the stock token tracker and Gully Score. | [gullylabs.xyz](https://gullylabs.xyz) | [website](https://github.com/gully-labs/website), [sdk](https://github.com/gully-labs/sdk), [umami](https://github.com/gully-labs/umami) |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gullypay-mark-256.png" height="40" alt="Gully Pay"> | **Gully Pay** | x402 payments, checkout and merchant OS, settling in USDC. The payment gateway for every Gully product. | [gullypay.xyz](https://gullypay.xyz) | [x402](https://github.com/gully-labs/x402) |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gullychain-icon-transparent-512.png" height="40" alt="Gully Chain"> | **Gully Chain** | The social chain where your profile is your wallet: Arbitrum Orbit L3, testnet chain 485590, Chain Kit for your own chain, DeepCore as the built-in launchpad. | [gullychain.xyz](https://gullychain.xyz) | [hyperlane-warp-ui-template](https://github.com/gully-labs/hyperlane-warp-ui-template), [arbitrum-token-bridge](https://github.com/gully-labs/arbitrum-token-bridge), [eth-faucet](https://github.com/gully-labs/eth-faucet), [safe-wallet-monorepo](https://github.com/gully-labs/safe-wallet-monorepo), [kernel](https://github.com/gully-labs/kernel), [alto](https://github.com/gully-labs/alto) |
-| | **Gully Core** | Launchpads, DEXes and stock markets as a service on one shared core. Outside builders pay a flat 0.30% of each trade. | [gullycore.xyz](https://gullycore.xyz) | gully-core, gully-core-app |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gullyrpc-icon-256.png" height="40" alt="Gully RPC"> | **Gully RPC** | Node control plane, RPC gateway and portal. Every Gully node is served through it, Gully Chain included. | [gullyrpc.xyz](https://gullyrpc.xyz) | [erpc](https://github.com/gully-labs/erpc), [grafana](https://github.com/gully-labs/grafana) |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gully-labs-icon-512.png" height="40" alt="Gully ID"> | **Gully ID** | Sign in with Gully: passkeys, wallets and email, one account for every Gully app. | [gullyid.xyz](https://gullyid.xyz) | [hydra](https://github.com/gully-labs/hydra), [SimpleWebAuthn](https://github.com/gully-labs/SimpleWebAuthn) |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/icon-transparent-256.png" height="40" alt="HolderMaps"> | **HolderMaps** | Holder bubble maps: who really holds a token, the biggest wallets and their linked clusters, on every chain we run. | [holdermaps.xyz](https://holdermaps.xyz) | <sub>private for now</sub> |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/icon-color-512.png" height="40" alt="Gully Security"> | **Gully Security** | AI security scans (not an audit), published reports, contract monitoring and human security reviews. | [gullysecurity.xyz](https://gullysecurity.xyz) | <sub>private for now</sub> |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gullystudio-icon-256.png" height="40" alt="Gully Studio"> | **Gully Studio** | The game studio: Unity 3D games on Gully Chain, built with the Gully Game SDK. | [gullystudio.xyz](https://gullystudio.xyz) | [gully-game-sdk](https://github.com/gully-labs/gully-game-sdk), [nakama](https://github.com/gully-labs/nakama), [Mirror](https://github.com/gully-labs/Mirror), [agones](https://github.com/gully-labs/agones) |
-| <img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/products/gullyai-icon-transparent-512.png" height="40" alt="Gully AI"> | **Gully AI** | An open-weight LLM API, self-hosted on vLLM, metered per product. | [gullyai.xyz](https://gullyai.xyz) | [vllm](https://github.com/gully-labs/vllm), [Qwen3.8](https://github.com/gully-labs/Qwen3.8) |
+| | Product | What it is | Public repos |
+|---|---|---|---|
+| <a href="https://gullylabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/labs/mark-reversed.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/labs/mark-color.svg" height="40" alt="Gully Labs"></picture></a> | **[Gully Labs](https://gullylabs.xyz)** | The parent brand: the hub for every product, the docs and the app. | [website](https://github.com/gully-labs/website), [gully-mcp](https://github.com/gully-labs/gully-mcp), [gully-devtools](https://github.com/gully-labs/gully-devtools), [sdk](https://github.com/gully-labs/sdk), [umami](https://github.com/gully-labs/umami), [VengeanceUI](https://github.com/gully-labs/VengeanceUI) |
+| <a href="https://gullycore.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/core/gully-core-icon-transparent-light.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/core/gully-core-icon-transparent-dark.svg" height="40" alt="Gully Core"></picture></a> | **[Gully Core](https://gullycore.xyz)** | Launchpads, DEXes and markets on one shared core. | [gully-core-sdk](https://github.com/gully-labs/gully-core-sdk), [gully-core](https://github.com/gully-labs/gully-core) |
+| <a href="https://routerhouse.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/rh/mark-roofline-on-dark.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/rh/mark-roofline-on-light.svg" height="40" alt="RouterHouse"></picture></a> | **[RouterHouse](https://routerhouse.xyz)** | RouterHouse by Gully Core: one swap API, every venue compared. Own organisation: <a href="https://github.com/routerhouse">github.com/routerhouse</a>. | [routerhouse-sdk](https://github.com/routerhouse/routerhouse-sdk), [examples](https://github.com/routerhouse/examples) |
+| <a href="https://gullychain.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/chain/gc-icon.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/chain/gc-icon.svg" height="40" alt="Gully Chain"></picture></a> | **[Gully Chain](https://gullychain.xyz)** | The social chain where your profile is your wallet. Testnet (chain 485590). | [eth-faucet](https://github.com/gully-labs/eth-faucet), [hyperlane-warp-ui-template](https://github.com/gully-labs/hyperlane-warp-ui-template), [dimension-adapters](https://github.com/gully-labs/dimension-adapters), [DefiLlama-Adapters](https://github.com/gully-labs/DefiLlama-Adapters), [token-lists](https://github.com/gully-labs/token-lists), [arbitrum-token-bridge](https://github.com/gully-labs/arbitrum-token-bridge), [zora-protocol](https://github.com/gully-labs/zora-protocol), [v3-staker](https://github.com/gully-labs/v3-staker), [v3-sdk](https://github.com/gully-labs/v3-sdk), [v3-periphery](https://github.com/gully-labs/v3-periphery), [v3-core](https://github.com/gully-labs/v3-core), [token-bridge-contracts](https://github.com/gully-labs/token-bridge-contracts), [swap-router-contracts](https://github.com/gully-labs/swap-router-contracts), [stylus-sdk-rs](https://github.com/gully-labs/stylus-sdk-rs), [stylus-hello-world](https://github.com/gully-labs/stylus-hello-world), [sourcify](https://github.com/gully-labs/sourcify), [sdk-core](https://github.com/gully-labs/sdk-core), [permit2](https://github.com/gully-labs/permit2), [multicall3](https://github.com/gully-labs/multicall3), [l2beat](https://github.com/gully-labs/l2beat), [kernel-7579-plugins](https://github.com/gully-labs/kernel-7579-plugins), [kernel](https://github.com/gully-labs/kernel), [hyperlane-registry](https://github.com/gully-labs/hyperlane-registry), [hyperlane-monorepo](https://github.com/gully-labs/hyperlane-monorepo), [ethernal](https://github.com/gully-labs/ethernal), [ens-contracts](https://github.com/gully-labs/ens-contracts), [deploy-v3](https://github.com/gully-labs/deploy-v3), [chains-1](https://github.com/gully-labs/chains-1), [chains](https://github.com/gully-labs/chains), [chainlist](https://github.com/gully-labs/chainlist) |
+| <a href="https://gullymultisig.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/chain/gc-icon.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/chain/gc-icon.svg" height="40" alt="Gully Multisig"></picture></a> | **[Gully Multisig](https://gullymultisig.xyz)** | Safe multisig wallets on Gully Chain and the chains Gully Core runs on. | [safe-wallet-monorepo](https://github.com/gully-labs/safe-wallet-monorepo), [safe-smart-account](https://github.com/gully-labs/safe-smart-account), [safe-infrastructure](https://github.com/gully-labs/safe-infrastructure), [safe-singleton-factory](https://github.com/gully-labs/safe-singleton-factory), [safe-modules](https://github.com/gully-labs/safe-modules) |
+| <a href="https://gullyid.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/id/gullyid-mark.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/id/gullyid-mark-on-light.svg" height="40" alt="Gully ID"></picture></a> | **[Gully ID](https://gullyid.xyz)** | Sign in with Gully: passkeys, wallets and email, one account for every Gully app. | [gully-id-sdk](https://github.com/gully-labs/gully-id-sdk), [SimpleWebAuthn](https://github.com/gully-labs/SimpleWebAuthn), [hydra](https://github.com/gully-labs/hydra) |
+| <a href="https://gullypay.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/pay/gullypay-mark.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/pay/gullypay-mark.svg" height="40" alt="Gully Pay"></picture></a> | **[Gully Pay](https://gullypay.xyz)** | x402 payments, checkout and merchant tools: the payment gateway for every Gully product. | [x402](https://github.com/gully-labs/x402) |
+| <a href="https://gullyrpc.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/rpc/gullyrpc-icon-128.png"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/rpc/gullyrpc-icon-128.png" height="40" alt="Gully RPC"></picture></a> | **[Gully RPC](https://gullyrpc.xyz)** | The RPC gateway and node control plane every Gully node is served through. | [erpc](https://github.com/gully-labs/erpc), [grafana](https://github.com/gully-labs/grafana) |
+| <a href="https://swoopads.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/swoop/mark-reversed.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/swoop/mark.svg" height="40" alt="Swoop Ads"></picture></a> | **[Swoop Ads](https://swoopads.xyz)** | Ads that fit the slot or collapse, for sites, apps and games. | [swoop-mobile](https://github.com/gully-labs/swoop-mobile) |
+| <a href="https://cairnfeeds.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/cairn/cairn-mark-color-dark.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/cairn/cairn-mark-color-light.svg" height="40" alt="Cairn"></picture></a> | **[Cairn](https://cairnfeeds.xyz)** | Price feeds (oracle) on Kinetiq Elysium; reads are free. | <sub>none public</sub> |
+| <a href="https://kre8.fun"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/kre8/kre8-icon-192.png"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/kre8/kre8-icon-192.png" height="40" alt="kre8"></picture></a> | **[kre8](https://kre8.fun)** | The consumer app for creators and coins. | <sub>none public</sub> |
+| <a href="https://gullyai.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/ai/gullyai-mark.svg"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/ai/gullyai-mark-on-light.svg" height="40" alt="Gully AI"></picture></a> | **[Gully AI](https://gullyai.xyz)** | The Gully assistant, Zayden, on open-weight models. | [vllm](https://github.com/gully-labs/vllm), [Qwen3.8](https://github.com/gully-labs/Qwen3.8), [Open-Sora](https://github.com/gully-labs/Open-Sora), [openclaw](https://github.com/gully-labs/openclaw), [ColossalAI](https://github.com/gully-labs/ColossalAI) |
+| <a href="https://gullystudio.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/studio/gullystudio-icon-128.png"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/marks/studio/gullystudio-icon-128.png" height="40" alt="Gully Studio"></picture></a> | **[Gully Studio](https://gullystudio.xyz)** | The game studio: Unity games built with the Gully Game SDK. | [gully-game-sdk](https://github.com/gully-labs/gully-game-sdk), [unity-builder](https://github.com/gully-labs/unity-builder), [quilkin](https://github.com/gully-labs/quilkin), [open-match](https://github.com/gully-labs/open-match), [nakama](https://github.com/gully-labs/nakama), [Mirror](https://github.com/gully-labs/Mirror) |
 
-New to the stack? Start at the [docs](https://docs.gullylabs.xyz) or ask [Gully AI](https://gullylabs.xyz/ask).
+Gully Chain is on testnet (chain 485590); its mainnet is not live yet. Forks keep their upstream licence and notices; each fork's README names the upstream and says what we use it for. They are not affiliated with or endorsed by their upstream authors.
 
-## Our projects
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <br><b><a href="https://gullycore.xyz/">Gully Core</a></b>
-      <br>Launch on one core. Launchpads, DEXes and stock markets as a service, with a router and vaults. Built on PancakeSwap Infinity's audited core.
-      <br><sub>Anubis live · Gully Chain testnet · more chains coming</sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://peddles.xyz/"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/cards/peddles.png" alt="Peddles" width="100%"></a>
-      <br><b><a href="https://peddles.xyz/">Peddles</a></b>
-      <br>Launch, trade and play. Memecoins paired to tokenised stocks.
-      <br><sub>Base · Robinhood · BNB Chain · Arc</sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://peddleswap.xyz/"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/cards/peddleswap.png" alt="PeddleSwap" width="100%"></a>
-      <br><b><a href="https://peddleswap.xyz/">PeddleSwap</a></b>
-      <br>Swap. Lock. Launch. V2 and V3 liquidity, lockers and a bridge page.
-      <br><sub>Robinhood · Base · Arc</sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://peddlequest.xyz/"><img src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/cards/peddlequest.png" alt="PeddleQuest" width="100%"></a>
-      <br><b><a href="https://peddlequest.xyz/">PeddleQuest</a></b>
-      <br>Quest on-chain, earn the proof. Escrowed rewards and soulbound badges.
-      <br><sub>Base · Robinhood · BNB Chain · Arc</sub>
-    </td>
-  </tr>
-</table>
-
-## Repositories
-
-- [website](https://github.com/gully-labs/website): the source of gullylabs.xyz, the docs and the app.
-- [sdk](https://github.com/gully-labs/sdk): `@gullylabs/tracker`, `@gullylabs/widget` and `@gullylabs/holders`. MIT.
-- [gully-game-sdk](https://github.com/gully-labs/gully-game-sdk): the Unity client for Gully ID, Gully Chain, Gully Pay and Gully Arcade. MIT.
-- [gully-chain-starter](https://github.com/gully-labs/gully-chain-starter): Foundry contracts and a Vite + React + viem app for Gully Chain Testnet.
-- [umami](https://github.com/gully-labs/umami/tree/gully/analytics): the Gully Analytics fork.
-- The other public repos are forks of the open-source pieces Gully Chain, Gully Pay, Gully RPC, Gully ID, Gully Studio and Gully AI run on (Arbitrum Orbit, ZeroDev Kernel, Pimlico Alto, Safe, Uniswap v3, Hyperlane, x402, eRPC, Grafana, Ory Hydra, SimpleWebAuthn, Nakama, Agones, vLLM and more). Every repo carries the logo of the product it belongs to; each fork's README says what we use it for and under which licence. They are not affiliated with or endorsed by their upstream authors.
-
-| Product | Repos |
-|---|---|
-| Gully Labs | website, gully-ops, sdk, umami, VengeanceUI |
-| Gully Chain | gully-street (+ ios, android), gully-explorer, gullychain-sdk, gully-bridge-sdk, gully-quests, gully-dm, gully-bots, gully-copytrade, gully-chain-starter, the Chain Kit repos, and the chain forks (bridge, faucet, Safe, Uniswap v3, Kernel, Alto, Hyperlane, ENS, token lists, registries) |
-| Gully Core | gully-core, gully-core-app |
-| Gully Pay | gull-pay, x402 |
-| Gully RPC | gully-rpc, erpc, grafana |
-| Gully ID | gully-id, hydra, SimpleWebAuthn |
-| Gully Security | gully-security |
-| Gully Studio | gully-game-sdk, gully-studio-unity-template, unity-builder, Mirror, nakama, quilkin, open-match, agones |
-| Gully AI | gully-ai, vllm, Qwen3.8, ColossalAI, Open-Sora, openclaw |
-
-## Find us
-
-[Website](https://gullylabs.xyz) · [Docs](https://docs.gullylabs.xyz) · [X @Gully_Labs](https://x.com/Gully_Labs) · [Telegram @GullyChain](https://t.me/GullyChain) · [Discord](https://discord.com/invite/tY2ErsNNBp) · [Telegram news @GullyLabsNews](https://t.me/GullyLabsNews) · [Bot @GullyLabsBot](https://t.me/GullyLabsBot) · [team@gullylabs.xyz](mailto:team@gullylabs.xyz)
-
-Smart contracts, dApps, chain infrastructure and security work on request: [gullylabs.xyz/services](https://gullylabs.xyz/services).
-
-<p align="center">
-  <a href="https://gullylabs.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/gully-labs-powered-by-dark.svg">
-      <img alt="Powered by Gully Labs" src="https://raw.githubusercontent.com/gully-labs/.github/main/profile/assets/gully-labs-powered-by-light.svg" width="256" height="88">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><sub>© 2026 Gully Labs · <a href="https://gullylabs.xyz">gullylabs.xyz</a> · You Think It, We Ship It.</sub></p>
+Start at the [docs](https://docs.gullylabs.xyz). Security reports: team@gullylabs.xyz.

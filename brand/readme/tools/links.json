@@ -1,0 +1,78 @@
+{
+  "_": "Button rows per product. Every href is in gully-ops stack/registry/products.json (hosts, socials, bots), sites/_shared/community.json (Gully Chain channels) or the live gullylabs.xyz footer (Gully Labs X, news channel, bot).",
+  "gully-labs": {
+    "labs": [
+      { "id": "site", "label": "gullylabs.xyz", "href": "https://gullylabs.xyz", "kitMark": true, "alt": "Website: gullylabs.xyz" },
+      { "id": "docs", "label": "Docs", "href": "https://docs.gullylabs.xyz", "icon": "book-open", "alt": "Docs" },
+      { "id": "docs-sdk", "label": "SDK docs", "href": "https://docs.gullylabs.xyz/sdk", "icon": "book-open", "alt": "SDK docs" },
+      { "id": "docs-chain", "label": "Developer docs", "href": "https://docs.gullychain.xyz/", "icon": "book-open", "alt": "Developer docs on docs.gullychain.xyz" },
+      { "id": "docs-chain-mcp", "label": "MCP guide", "href": "https://docs.gullychain.xyz/mcp-server/", "icon": "book-open", "alt": "MCP server guide on docs.gullychain.xyz" },
+      { "id": "status", "label": "Status", "href": "https://status.gullylabs.xyz", "icon": "activity", "alt": "Status page" },
+      { "id": "x", "label": "@Gully_Labs", "href": "https://x.com/Gully_Labs", "social": "x", "alt": "Gully Labs on X" },
+      { "id": "news", "label": "News", "href": "https://t.me/GullyLabsNews", "social": "telegram", "alt": "Gully Labs news on Telegram" },
+      { "id": "bot", "label": "@GullyLabsBot", "href": "https://t.me/GullyLabsBot", "social": "telegram", "alt": "Gully Labs bot on Telegram" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" },
+      { "id": "npm", "label": "npm", "href": "https://www.npmjs.com/org/gullylabs", "icon": "package", "alt": "@gullylabs on npm" }
+    ],
+    "chain": [
+      { "id": "site", "label": "gullychain.xyz", "href": "https://gullychain.xyz", "kitMark": true, "alt": "Website: gullychain.xyz" },
+      { "id": "docs", "label": "Docs", "href": "https://docs.gullychain.xyz", "icon": "book-open", "alt": "Docs" },
+      { "id": "explorer", "label": "Testnet explorer", "href": "https://testnet.gullyscan.xyz", "icon": "search", "alt": "Gully Chain Testnet explorer" },
+      { "id": "faucet", "label": "Testnet faucet", "href": "https://faucet.gullychain.xyz", "icon": "droplet", "alt": "Gully Chain Testnet faucet" },
+      { "id": "x", "label": "@Gully_Chain", "href": "https://x.com/Gully_Chain", "social": "x", "alt": "Gully Chain on X" },
+      { "id": "news", "label": "News", "href": "https://t.me/GullyChain", "social": "telegram", "alt": "Gully Chain news on Telegram" },
+      { "id": "discord", "label": "Discord", "href": "https://discord.com/invite/tY2ErsNNBp", "social": "discord", "alt": "Gully Chain on Discord" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" }
+    ],
+    "multisig": [
+      { "id": "site", "label": "gullymultisig.xyz", "href": "https://gullymultisig.xyz", "kitMark": true, "alt": "Website: gullymultisig.xyz" },
+      { "id": "docs", "label": "Docs", "href": "https://docs.gullychain.xyz", "icon": "book-open", "alt": "Gully Chain docs" },
+      { "id": "x", "label": "@Gully_Chain", "href": "https://x.com/Gully_Chain", "social": "x", "alt": "Gully Chain on X" },
+      { "id": "discord", "label": "Discord", "href": "https://discord.com/invite/tY2ErsNNBp", "social": "discord", "alt": "Gully Chain on Discord" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" }
+    ],
+    "core": [
+      { "id": "site", "label": "gullycore.xyz", "href": "https://gullycore.xyz", "kitMark": true, "alt": "Website: gullycore.xyz" },
+      { "id": "app", "label": "Open app", "href": "https://app.gullycore.xyz", "icon": "app-window", "alt": "Open the Gully Core app" },
+      { "id": "docs", "label": "Docs", "href": "https://docs.gullycore.xyz", "icon": "book-open", "alt": "Docs" },
+      { "id": "x", "label": "@gullycore", "href": "https://x.com/gullycore", "social": "x", "alt": "Gully Core on X" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs/gully-core-sdk", "social": "github", "alt": "Gully Core SDK on GitHub" },
+      { "id": "npm", "label": "npm", "href": "https://www.npmjs.com/package/@gullylabs/core-sdk", "icon": "package", "alt": "@gullylabs/core-sdk on npm" }
+    ],
+    "id": [
+      { "id": "site", "label": "gullyid.xyz", "href": "https://gullyid.xyz", "kitMark": true, "alt": "Website: gullyid.xyz" },
+      { "id": "docs", "label": "Developers", "href": "https://gullyid.xyz/developers", "icon": "book-open", "alt": "Gully ID developer docs" },
+      { "id": "bot", "label": "@GullyIDBot", "href": "https://t.me/GullyIDBot", "social": "telegram", "alt": "Gully ID bot on Telegram" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" },
+      { "id": "npm", "label": "npm", "href": "https://www.npmjs.com/package/@gullylabs/id", "icon": "package", "alt": "@gullylabs/id on npm" }
+    ],
+    "pay": [
+      { "id": "site", "label": "gullypay.xyz", "href": "https://gullypay.xyz", "kitMark": true, "alt": "Website: gullypay.xyz" },
+      { "id": "docs", "label": "Docs", "href": "https://gullypay.xyz/docs", "icon": "book-open", "alt": "Gully Pay docs" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" }
+    ],
+    "rpc": [
+      { "id": "site", "label": "gullyrpc.xyz", "href": "https://gullyrpc.xyz", "kitMark": true, "alt": "Website: gullyrpc.xyz" },
+      { "id": "app", "label": "Open app", "href": "https://app.gullyrpc.xyz", "icon": "app-window", "alt": "Open the Gully RPC app" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" }
+    ],
+    "ai": [
+      { "id": "site", "label": "gullyai.xyz", "href": "https://gullyai.xyz", "kitMark": true, "alt": "Website: gullyai.xyz" },
+      { "id": "docs", "label": "Docs", "href": "https://docs.gullyai.xyz", "icon": "book-open", "alt": "Gully AI docs" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" }
+    ],
+    "studio": [
+      { "id": "site", "label": "gullystudio.xyz", "href": "https://gullystudio.xyz", "kitMark": true, "alt": "Website: gullystudio.xyz" },
+      { "id": "docs", "label": "Docs", "href": "https://docs.gullystudio.xyz", "icon": "book-open", "alt": "Gully Studio docs" },
+      { "id": "dev", "label": "Developers", "href": "https://dev.gullystudio.xyz", "icon": "code", "alt": "Gully Studio developer portal" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs", "social": "github", "alt": "Gully Labs on GitHub" }
+    ],
+    "swoop": [
+      { "id": "site", "label": "swoopads.xyz", "href": "https://swoopads.xyz", "kitMark": true, "alt": "Website: swoopads.xyz" },
+      { "id": "app", "label": "Open app", "href": "https://app.swoopads.xyz", "icon": "app-window", "alt": "Open the Swoop Ads app" },
+      { "id": "docs-mobile", "label": "Mobile docs", "href": "https://docs.swoopads.xyz/mobile/", "icon": "book-open", "alt": "Swoop Ads mobile docs" },
+      { "id": "bot", "label": "@SwoopAdsBot", "href": "https://t.me/SwoopAdsBot", "social": "telegram", "alt": "Swoop Ads bot on Telegram" },
+      { "id": "github", "label": "GitHub", "href": "https://github.com/gully-labs/swoop-mobile", "social": "github", "alt": "swoop-mobile on GitHub" }
+    ]
+  }
+}
