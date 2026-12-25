@@ -18,8 +18,8 @@ stroke colour set. Banners: rendered by gully-ops `stack/org-profiles/render.mjs
 | `profile/assets/products/railhaus-light.svg` | gully-protocol/design/railhaus-brand-2026-12-18/direction-a/kit/logo/mark-on-light.svg | `774a5c5a6841932150e4169ecb2b8f84fd48b3fc71005b73035694a0ef2fb725` |
 | `profile/assets/products/morionchain-dark.svg` | gully-protocol/design/morion-brand-2026-12-16/kit/logo/morion-mark-on-dark.svg | `fa1c3fd1b5c8a86e6030cadd9a7c0f6c0bd3d9ed64053f524d099f6b706a7e38` |
 | `profile/assets/products/morionchain-light.svg` | gully-protocol/design/morion-brand-2026-12-16/kit/logo/morion-mark-on-light.svg | `6cb336b39527fdaf79961844662556de76974e36f72224e091c3becf9ba07885` |
-| `profile/assets/products/askzayden-dark.svg` | gully-protocol/design/zayden-a-2026-12-17/kit/logo/zayden-mark-on-dark.svg | `b28700829f591299d007d0c44dea7bbba116a4d6f682453beb86f3455e84fd60` |
-| `profile/assets/products/askzayden-light.svg` | gully-protocol/design/zayden-a-2026-12-17/kit/logo/zayden-mark-on-light.svg | `9273669752841d8a28be9bfa9013adcdbaf5a3b617366e3d928648b9eb96a6ef` |
+| `profile/assets/products/askzayden-dark.svg` | gully-protocol/design/zayden-kit/logo/zayden-mark-on-dark.svg | `4f36c5092f36a9d09e1ca8a8978b452c9a86587a1492eaf681b78b45675279cb` |
+| `profile/assets/products/askzayden-light.svg` | gully-protocol/design/zayden-kit/logo/zayden-mark-on-light.svg | `4f36c5092f36a9d09e1ca8a8978b452c9a86587a1492eaf681b78b45675279cb` |
 | `profile/assets/products/cairnfeeds-dark.svg` | gully-protocol/design/cairn-2026-11-30/kit/b/mark-color-dark.svg | `6c6b76a3202bcc326c565fc08e64c459c26abb074b8a0411bac54d27f057c5fa` |
 | `profile/assets/products/cairnfeeds-light.svg` | gully-protocol/design/cairn-2026-11-30/kit/b/mark-color-light.svg | `da2f5c33765f293718a31fc51a213fbf7a4a86ab20598de85d6a706528f25346` |
 | `profile/assets/products/kre8fun-dark.png` | git:gully-street:origin/main:public/brand/kre8/kre8-icon-dark-1024.png | `2755185c6f304da096ec51f739828a8d2aaccf14fc2560a88125d78480787e28` |
